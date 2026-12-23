@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Astha Singh 👋
 
-<!--
-**astha1009/astha1009** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE (Artificial Intelligence) Student
 
-Here are some ideas to get you started:
+💻 Currently Learning Python, Machine Learning & AI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🤖 Interested in Artificial Intelligence and Real-World AI Solutions
+
+🚀 Working on AI/ML and Web Development Projects
+
+### Technical Skills
+- Python
+- C++
+- HTML & CSS
+- NumPy & Pandas
+- Scikit-learn
+- Machine Learning
+
+### Connect With Me
+- Email:astha1009singh@gmail.com
